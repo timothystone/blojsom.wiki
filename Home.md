@@ -2,11 +2,11 @@ blojsom is ...
 
 A Java-based, full-featured, multi-blog, multi-user software package that was inspired by blosxom. blojsom aims to retain a simplicity in design while adding flexibility in areas such as the flavors, templating, plugins, and the ability to run multiple blogs with a single blojsom installation.
 
-The software behind Apple's Mac OS X Tiger Server Weblog Server. Apple's press release.
+[blojsom was the software behind Apple's Mac OS X Tiger Server Weblog Server](http://www.apple.com/pr/library/2004/06/28Apple-Previews-Mac-OS-X-Server-Tiger.html).
 
 Current release: blojsom 3.5-SNAPSHOT.
 
-Users Guide | Developers Guide | Articles
+User's Guide | Developer's Guide | Articles
 
 Wondering what blojsom can do? Here's a short list of features and capabilities.
 
